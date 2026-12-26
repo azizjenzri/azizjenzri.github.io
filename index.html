@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Aziz Jenzri | AI and data science engineering student</title>
+<meta name="description" content="Portfolio of Aziz Jenzri: computer vision, machine learning and full-stack projects. Play rock paper scissors against an octopus that learns your habits.">
+<link rel="canonical" href="https://azizjenzri.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://azizjenzri.github.io/">
+<meta property="og:title" content="Aziz Jenzri | AI and data science engineering student">
+<meta property="og:description" content="Portfolio of Aziz Jenzri: computer vision, machine learning and full-stack projects. Play rock paper scissors against an octopus that learns your habits.">
+<meta property="og:image" content="https://azizjenzri.github.io/images/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..800&family=Space+Grotesk:wght@500..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="glow"></div><canvas id="net" aria-hidden="true"></canvas><canvas id="netf" aria-hidden="true"></canvas>
+<header>
+ <a class="logo" href="#home" aria-label="Aziz Jenzri, home"><svg viewBox="0 0 52 38" aria-hidden="true" fill="none" stroke-width="3" stroke-linecap="round"><path d="M5 32 16 6l11 26M10 22h12" stroke="var(--ink)"/><path d="M45 7v17a8 8 0 0 1-14 5" stroke="var(--acc)"/><g fill="var(--ink)"><circle cx="5" cy="32" r="4"/><circle cx="16" cy="6" r="4"/><circle cx="27" cy="32" r="4"/></g><g fill="var(--acc)"><circle cx="45" cy="7" r="4"/><circle cx="31" cy="28" r="3"/></g></svg></a>
+ <nav aria-label="Sections" id="nav"></nav>
+ <button id="shift" type="button"></button>
+ <a class="btn s" href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>Contact me</a>
+</header>
+<nav id="dots" aria-label="Jump to section"></nav>
+
+<a class="skip" href="#projects">Skip to projects</a>
+<main>
+<section id="home" class="band" data-n="Home">
+ <div class="say">
+  <h1>Aziz Jenzri</h1>
+  <p class="role">AI and data science engineering student</p>
+  <p class="txt">I put AI to work in real products: spotting defects in a factory, choosing safe training plans, summarizing content for call‑center agents.</p>
+  <div class="cta"><a class="btn f" href="#projects"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></svg>Explore projects</a><a class="btn cv" href="CV_Aziz_Jenzri_EN.pdf" download="CV_Aziz_Jenzri_EN.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 20h16"/></svg>Download CV</a></div>
+  <ul class="facts"><li><b>9</b>projects</li><li><b>3</b>internships</li><li><b>10</b>certificates</li></ul>
+ </div>
+ <div class="me" id="me"><div id="par"><div class="pic"><img src="images/aziz.webp" width="1308" height="1352" alt="Aziz Jenzri, wearing glasses, a white shirt and a blue conference lanyard"><i class="shine" id="shine" aria-hidden="true"></i></div></div><button class="btn" id="abb" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.500 20.500c1-4 4-6 7.500-6s6.500 2 7.500 6"/></svg>About Aziz</button></div>
+ <div class="soc"><a href="https://www.linkedin.com/in/medazizjenzri/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 11v5M8 8v.01M12 16v-5m0 2.2c0-2.8 4-3 4 0V16"/></svg></a><a href="#contact" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg></a><span>Sousse, Tunisia</span></div>
+ <a class="more" href="#projects"><i aria-hidden="true"></i>Scroll to explore</a>
+</section>
+
+<section id="projects" class="band" data-n="Projects"><div class="in">
+ <div class="top"><div><h2>Projects</h2><div id="cats" role="group" aria-label="Filter projects by topic"></div></div><button class="btn s" id="allb" type="button" aria-pressed="false"></button></div>
+ <div id="rail" tabindex="0" role="region" aria-label="Projects, use the arrow keys to move"></div>
+ <div class="ctl" id="ctl"><button class="btn s" type="button" id="prev">Previous</button><span aria-hidden="true"></span><button class="btn s" type="button" id="next">Next</button></div>
+</div></section>
+
+<section id="experience" class="band" data-n="Experience"><div class="in xp">
+ <div class="side"><div class="holo" data-net></div><h2>Experience</h2><p class="mute">Three internships, from a simulated robot to a brick factory to a call-center platform.</p><p>I'm looking for a role in computer vision, AI or <span style="white-space:nowrap">full-stack</span> development.</p></div>
+ <div id="xl" class="glass"></div>
+</div></section>
+
+<section id="skills" class="band" data-n="Skills"><div class="in">
+ <h2>Skills</h2><p class="mute" style="margin-top:12px">AI is the core. The rest is how I ship it.</p>
+ <div class="sk"><div class="lens" id="lens"><div class="orb" data-net></div><svg viewBox="0 0 620 459" aria-hidden="true"><ellipse cx="310" cy="229" rx="242" ry="197" fill="none" stroke="var(--line)" stroke-width="1.5"/><ellipse class="dash" cx="310" cy="229" rx="172" ry="138" fill="none" stroke="var(--acc)" stroke-width="1.5" stroke-dasharray="4 8" opacity=".6"/><path id="ray" stroke="var(--acc)" stroke-width="2" opacity=".8" d=""/></svg><b class="core" aria-hidden="true">AI</b></div>
+ <div id="sp" class="glass" aria-live="polite"></div></div>
+</div></section>
+
+<section id="certificates" class="band" data-n="Education"><div class="in">
+ <h2>Education and certificates</h2>
+ <div class="ed"><div>
+  <div class="sch"><h3>EPI Digital School, Sousse</h3><p>Engineering degree in AI and data science, year 2</p><p class="mute">Since September 2025</p></div>
+  <div class="sch"><h3>ISSAT Sousse</h3><p>Bachelor's degree in electronics, electrical engineering and automation</p><p class="mute">2022 to 2025</p></div>
+  <div class="sch"><h3>Languages</h3><p>Arabic (native), French (B2), English (advanced)</p></div>
+  <div class="holo" data-net></div>
+ </div><div class="cb glass">
+  <div class="key"><h3>Computer Vision for Industrial Inspection</h3><p>NVIDIA, January 2025. One month later I started building the brick inspection system.</p><p><a href="https://learn.nvidia.com/certificates?id=PV8c_jE3QomEE0TyJpgd5g" target="_blank" rel="noopener" style="color:var(--acc);font-weight:650;text-underline-offset:4px">Verify certificate</a></p></div>
+  <div class="cg"><div><h4>AI and vision</h4><ul class="cl"></ul></div><div><h4>Cloud, robotics and tools</h4><ul class="cl"></ul></div></div>
+ </div></div>
+</div></section>
+
+<section id="ieee" class="band" data-n="IEEE"><div class="in ieg">
+ <div class="il"><img class="ilg" src="images/ieee.webp" width="620" height="188" alt="IEEE"><div class="holo" data-net></div><p class="kick">Leadership and community</p><h2>IEEE journey</h2>
+  <p class="win"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v5a5 5 0 0 1-10 0zM7 5H3.500c0 4 1.500 5.500 4 5.500M17 5h3.500c0 4-1.500 5.500-4 5.500M12 14v4M8 20.500h8M9.500 18h5"/></svg><span>Our branch won the <b>Outstanding Student Branch Award 2026</b> from the IEEE Tunisia Section.</span></p></div>
+ <div><div class="st"><div><b>12</b><span>Chapter events and workshops</span></div><div><b>500+</b><span>Attendances</span></div></div>
+  <ol class="tl">
+   <li><p class="t">From January 2027</p><h3>Vice Chair · IEEE EPI</h3><p>Helping lead the student branch, its teams and its events.</p></li>
+   <li><p class="t">January 2026 to present</p><h3>Secretary · IEEE CIS</h3><p>I coordinate the activities of the Computational Intelligence Society chapter at EPI, keep its records and report its events. In 2026: HackArena 2.0, SaveLives AI Challenge, Karar AI and the PROTOCOL bootcamp.</p></li>
+   <li><p class="t">August to October 2026</p><h3>Ambassador · CISTAC 1.0</h3><p>I promoted the society's Tunisia conference, themed on neuroscience and AI, to students and professionals.</p></li>
+   <li><p class="t">February to April 2026</p><h3>Ambassador · IEEE AESS Hackathon</h3><p>I encouraged students to join a sustainability hackathon on space electronics and green radar.</p></li>
+  </ol></div>
+</div></section>
+
+<section id="contact" class="band" data-n="Contact"><div class="in cg2"><div class="stack">
+ <h2>Get in touch</h2>
+ <p>Have an internship, a role or a vision problem in mind? Write to me.</p>
+ <a class="mail" href="mailto:azizjenzri00@gmail.com">azizjenzri00@gmail.com</a>
+ <div class="row"><button class="btn f" id="cp" type="button">Copy email</button><a class="btn" href="https://www.linkedin.com/in/medazizjenzri/" target="_blank" rel="noopener">LinkedIn</a><a class="btn cv" href="CV_Aziz_Jenzri_EN.pdf" download="CV_Aziz_Jenzri_EN.pdf">Download CV</a></div>
+</div><button id="jr" type="button" aria-label="Chat with Aziz Jr"><span class="bub">Any question? Ask me!</span></button></div></section>
+</main>
+<footer><div class="in">Aziz Jenzri, Sousse, Tunisia</div></footer>
+
+<dialog id="pd" aria-labelledby="pdt"></dialog>
+<dialog id="ab" aria-labelledby="abt"><div class="hd2"><h2 id="abt">About Aziz</h2><button class="x" type="button" aria-label="Close">×</button></div><div class="bd2"><div class="ph"><img src="images/aziz-cistac.webp" alt="Aziz Jenzri at the CISTAC 1.0 conference, in front of the IEEE partners wall" width="840" height="1120"></div><div class="tx">
+<p class="loc">Sousse, Tunisia</p><h3>Applied AI, from camera to app</h3>
+<p>I'm Aziz, an engineering student in AI and data science at EPI Digital School in Sousse. I build computer vision and machine learning systems, and the <span style="white-space:nowrap">full-stack</span> apps around them.</p>
+<p>My bachelor's was in electronics and automation, so I like AI that meets the real world: a camera on a brick factory line, a robot finding its way, an app that adapts training to a person's health.</p>
+<p>I'm Secretary of the IEEE Computational Intelligence Society chapter at EPI, and Vice Chair of IEEE EPI from January 2027. I'm looking for a role in computer vision, AI or <span style="white-space:nowrap">full-stack</span> development.</p>
+<div class="row"><a class="btn f" href="#experience">My experience</a><a class="btn" href="#projects">My projects</a></div></div></div></dialog>
+<div id="dock"><button id="stop" type="button" aria-pressed="false"></button><button id="ask" type="button" aria-expanded="false" aria-controls="chat"></button></div>
+<aside id="chat" hidden aria-label="Aziz Jr, the assistant of this site"><div class="h"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 3c.9 6 3 8 9 9-6 1-8.100 3-9 9-.9-6-3-8-9-9 6-1 8.100-3 9-9zM19.500 1.500c.3 2 1 2.700 3 3-2 .3-2.700 1-3 3-.3-2-1-2.700-3-3 2-.3 2.700-1 3-3z" fill="currentColor"/></svg><b>Aziz Jr</b><button type="button" id="cx" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
+<div class="tb"><div class="sg" role="group" aria-label="Mode"><button type="button" id="tc" aria-pressed="true">Chat</button><button type="button" id="tr" aria-pressed="false">Match a role</button></div><button type="button" id="nw">New chat</button></div>
+<div id="wel"></div><div id="log" aria-live="polite" hidden></div><div id="sug" hidden></div>
+<div id="role" hidden><h3>Does Aziz fit your role?</h3><p>Paste an internship or job offer, in English or French. I compare it with the skills on this site.</p><form id="rf"><textarea id="rt" rows="6" aria-label="Job or internship offer" placeholder="Paste the offer here…"></textarea><div class="row"><button class="btn s f">Check the match</button><button class="btn s" type="button" id="rx">Try an example</button></div></form><div id="rr" aria-live="polite"></div></div>
+<form id="cf"><input id="ci" aria-label="Your question" placeholder="Ask Aziz Jr about his work…" autocomplete="off"><button class="btn f">Send</button></form><p class="pv">Prepared answers. Nothing you type leaves this page.</p></aside>
+<div id="toast" role="status" hidden></div>
+
+<script src="js/octopus-game.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
